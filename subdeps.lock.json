@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T17:37:08.576Z",
+  "generatedAt": "2026-12-12T12:31:19.655Z",
   "packages": {
     "superpowers": {
       "spec": "git+https://github.com/obra/superpowers.git",
       "url": "https://github.com/obra/superpowers.git",
       "ref": "HEAD",
-      "resolved": "22f0b463e7a5e579904dd6211a520321035526f7"
+      "resolved": "522986dabe61efd8bee711a6ffe30df679cf6195"
     },
     "pi-subagents": {
       "spec": "git+https://github.com/15wtyuan/pi-subagents.git#session-view",
